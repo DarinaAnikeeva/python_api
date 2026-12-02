@@ -3,3 +3,4 @@ __pycache__
 .vscode
 .idea
 app.db
+django_app/db.sqlite3
