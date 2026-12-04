@@ -10,9 +10,6 @@ from src.routers.products import products_router
 from src.routers.auth import auth_router
 from src.routers.task import task_router
 from fastapi.middleware.cors import CORSMiddleware
-from src import models 
-
-Base.metadata.create_all(bind=engine)
 
 app = FastAPI( 
     title="Products and Users API",
